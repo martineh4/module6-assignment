@@ -6,6 +6,13 @@ This project serves as a guide on how to use **GitHub** and **VS Code** for vers
 ## Introduction
 GitHub is a platform with version conotrol used to manage code and VS Code is a code editor that can be used in conjunction with GitHub to aid in development.
 
+## Repository Setup
+1. Create a new repository on GitHub
+2. Clone your repository to create a local version
+3. Open the cloned folder in VS Code
+4. Add any initial files and commit changes
+5. Push to main branch to upload to GitHub
+
 ## Guide Sections
 1. GitHub repository setup
 2. Cloning and managing repositories in VS Code
