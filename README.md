@@ -41,8 +41,5 @@ Steps to resolve a merge conflict in GitHub include:
 4. Click **Commit merge**
 5. Merge the pull request into the main branch as usual
 
-## Guide Sections
-1. GitHub repository setup
-2. Cloning and managing repositories in VS Code
-3. Creating branches, commits, and pull requests
-4. Handling merge conflicts
+## Conclusion
+Using GitHub and VS Code together creates an efficient workflow for developers. Knowing how to properly setup repositories, use branches, submit pull requests and resolve merge conflicts is crucial for effective collaboration and well-structured code.
