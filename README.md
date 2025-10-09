@@ -16,12 +16,12 @@ GitHub is a platform with version conotrol used to manage code and VS Code is a 
 ## Branching and Commits
 Branches allow you to edit your code without affecting the main project.
 - Create a new branch:
-    - git checkout -b <branch-name>
+    - git checkout -b \<branch-name\>
 - Make and save changes with a commit:
-    - git add <file>
+    - git add \<file\>
     - git commit -m "Description of your update"
 - Push the branch to GitHub:
-    - git push origin <branch-name>
+    - git push origin \<branch-name\>
 
 ## Pull Requests and Review
 - Open a pull request (PR) in GitHub once your branch is ready
@@ -42,4 +42,6 @@ Steps to resolve a merge conflict in GitHub include:
 5. Merge the pull request into the main branch as usual
 
 ## Conclusion
-Using GitHub and VS Code together creates an efficient workflow for developers. Knowing how to properly setup repositories, use branches, submit pull requests and resolve merge conflicts is crucial for effective collaboration and well-structured code.
+Using GitHub and VS Code together creates an efficient workflow for developers. 
+Knowing how to properly setup repositories, use branches, submit pull requests,
+and resolve merge conflicts is crucial for effective collaboration and well-structured code.
