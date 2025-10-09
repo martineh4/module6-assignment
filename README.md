@@ -23,6 +23,12 @@ Branches allow you to edit your code without affecting the main project.
 - Push the branch to GitHub:
     - git push origin <branch-name>
 
+## Pull Requests and Review
+- Open a pull request (PR) in GitHub once your branch is ready
+- Explain what you changed and why
+- Make self-comments
+- Carefully Review and merge into main branch
+
 ## Guide Sections
 1. GitHub repository setup
 2. Cloning and managing repositories in VS Code
