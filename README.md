@@ -29,6 +29,18 @@ Branches allow you to edit your code without affecting the main project.
 - Make self-comments
 - Carefully Review and merge into main branch
 
+## Merge Conflicts
+Merge conflicts occur when two branches edit the same piece of code in different ways. Git does not know which version to keep, so you must resolve it manually. 
+
+Steps to resolve a merge conflict in GitHub include:
+1. Open the pull request with a merge conflict
+2. Click **Resolve conflicts** and edit the file
+    - Choose which version to keep
+    - Combine the changes into one version
+3. Click **Mark as resolved**
+4. Click **Commit merge**
+5. Merge the pull request into the main branch as usual
+
 ## Guide Sections
 1. GitHub repository setup
 2. Cloning and managing repositories in VS Code
