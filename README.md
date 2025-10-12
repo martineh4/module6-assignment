@@ -45,3 +45,6 @@ Steps to resolve a merge conflict in GitHub include:
 Using GitHub and VS Code together creates an efficient workflow for developers. 
 Knowing how to properly setup repositories, use branches, submit pull requests,
 and resolve merge conflicts is crucial for effective collaboration and well-structured code.
+
+## Screencast Overview
+https://www.loom.com/share/a87136cfa05b4541a1d34b2777561935
